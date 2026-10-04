@@ -1,0 +1,78 @@
+[English](README.md) · **Português (Brasil)**
+
+# ai-prose-patterns-pt
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)
+
+`ai-prose-patterns-pt` é uma ferramenta de linha de comando gratuita e de código aberto que aponta seis construções estruturais comuns em texto gerado por máquina em português do Brasil: pergunta retórica respondida na hora, listagem negativa, gerúndio de análise no fim da frase, falsa amplitude, marca de franqueza autocertificada e fragmentação dramática. É um lint editorial para quem escreve e revisa texto, não um detector de autoria. Roda offline sobre um arquivo txt, md ou html.
+
+## Sumário
+
+- [O que a ferramenta verifica](#o-que-a-ferramenta-verifica)
+- [Requisitos](#requisitos)
+- [Instalação](#instalação)
+- [Uso](#uso)
+- [Perguntas frequentes](#perguntas-frequentes)
+- [Limitações](#limitações)
+- [Como contribuir](#como-contribuir)
+- [Autor](#autor)
+- [Licença](#licença)
+
+## O que a ferramenta verifica
+
+1. **Pergunta retórica respondida na hora.** Uma pergunta curta seguida de uma resposta curta.
+2. **Listagem negativa.** Duas frases seguidas que abrem com "Não é".
+3. **Gerúndio de análise no fim da frase.** Frase que termina em gerúndio como "reforçando a importância".
+4. **Falsa amplitude.** Estruturas como "de pequenas lojas a grandes redes".
+5. **Franqueza autocertificada.** Expressões como "a verdade é que" e "sendo honesto".
+6. **Fragmentação dramática.** Três ou mais frases muito curtas em sequência.
+
+O repositório cobre construção de estrutura. Não procura clichê isolado nem vocabulário, que outras ferramentas tratam melhor.
+
+## Requisitos
+
+Python 3.9 ou superior. Só biblioteca padrão.
+
+## Instalação
+
+```bash
+git clone https://github.com/LucasFerrazSEO/ai-prose-patterns-pt.git
+cd ai-prose-patterns-pt
+```
+
+## Uso
+
+```bash
+python ai_prose_patterns_pt.py examples/texto-exemplo.md examples/texto-limpo.md
+python ai_prose_patterns_pt.py --texto "Trecho a conferir."
+cat texto.md | python ai_prose_patterns_pt.py
+```
+
+O código de saída é 0 quando os arquivos são lidos, mesmo com avisos, e 2 quando um arquivo não pode ser lido. Os arquivos de `examples/` são inventados para a demonstração.
+
+## Perguntas frequentes
+
+**A ferramenta diz se uma IA escreveu o texto?**
+Não. Pessoas também escrevem essas construções, e texto de IA muitas vezes não as tem. Cada aviso pede uma decisão humana, nada além disso.
+
+**É gratuita mesmo?**
+Sim. É código aberto sob a licença MIT.
+
+**Ela reescreve o texto?**
+Não. Só aponta o trecho.
+
+## Limitações
+
+Os padrões são expressões regulares e geram falso positivo, por exemplo uma pergunta legítima seguida de resposta curta. Foram escritos para o português do Brasil e não servem para outros idiomas. Relatório limpo não prova que o texto é bom.
+
+## Como contribuir
+
+Relatos de erro e sugestões são bem-vindos pelas [Issues do GitHub](https://github.com/LucasFerrazSEO/ai-prose-patterns-pt/issues).
+
+## Autor
+
+[Lucas Ferraz](https://lucasferraz.com) é especialista em SEO, criação de sites e Generative Engine Optimization e fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com).
+
+## Licença
+
+MIT. Veja [LICENSE](LICENSE).
