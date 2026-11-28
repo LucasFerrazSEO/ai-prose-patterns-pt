@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # ai-prose-patterns-pt
 
@@ -14,6 +14,8 @@
 - [Usage](#usage)
 - [FAQ](#faq)
 - [Limitations](#limitations)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -73,6 +75,23 @@ No. It only points at the passage.
 ## Limitations
 
 The patterns are regular expressions and produce false positives, for example a legitimate question followed by a short answer. They were written for Brazilian Portuguese and do not work for other languages. A clean report does not prove that the text is good.
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [Política editorial e método de medição](https://lucasferraz.com/politica-editorial/) (page on lucasferraz.com): who writes and reviews the author's site, how AI enters the process, what counts as a source and how errors are corrected.
+- [Chunking de conteúdo para IA sem fatiar o texto](https://lucasferraz.com/blog/passagem-citavel-e-chunking/) (article on lucasferraz.com): why a passage that stands on its own matters more than slicing the text into chunks for AI.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [citability-lint](https://github.com/LucasFerrazSEO/citability-lint): CLI that flags what keeps a passage from being cited by AI search.
+- [chunk-boundary-lint](https://github.com/LucasFerrazSEO/chunk-boundary-lint): CLI that checks whether the first paragraph of each section stands on its own when an AI extracts it.
+- [heading-structure-lint](https://github.com/LucasFerrazSEO/heading-structure-lint): CLI that checks heading hierarchy: single H1, no skipped levels, empty headings.
+- [keyword-density-report](https://github.com/LucasFerrazSEO/keyword-density-report): CLI for keyword density and top n-grams, tuned for Brazilian Portuguese.
+- [llm-api-python](https://github.com/LucasFerrazSEO/llm-api-python): Ready-to-use Python scripts to send a prompt to 13 AI APIs and get the reply.
 
 ## Contributing
 

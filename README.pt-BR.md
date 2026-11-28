@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # ai-prose-patterns-pt
 
@@ -14,6 +14,8 @@
 - [Uso](#uso)
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -64,6 +66,23 @@ Não. Só aponta o trecho.
 ## Limitações
 
 Os padrões são expressões regulares e geram falso positivo, por exemplo uma pergunta legítima seguida de resposta curta. Foram escritos para o português do Brasil e não servem para outros idiomas. Relatório limpo não prova que o texto é bom.
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [Política editorial e método de medição](https://lucasferraz.com/politica-editorial/) (página no lucasferraz.com): quem escreve e revisa o site do autor, como a IA entra no processo, o que vale como fonte e como corrigir um erro.
+- [Chunking de conteúdo para IA sem fatiar o texto](https://lucasferraz.com/blog/passagem-citavel-e-chunking/) (artigo no lucasferraz.com): por que a passagem que se sustenta sozinha importa mais do que fatiar o texto em pedaços para a IA.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [citability-lint](https://github.com/LucasFerrazSEO/citability-lint): CLI que aponta o que impede um trecho de ser citado pela busca com IA.
+- [chunk-boundary-lint](https://github.com/LucasFerrazSEO/chunk-boundary-lint): CLI que confere se o primeiro parágrafo de cada seção se sustenta sozinho quando uma IA o extrai.
+- [heading-structure-lint](https://github.com/LucasFerrazSEO/heading-structure-lint): CLI que confere a hierarquia de headings: H1 único, sem nível pulado, sem heading vazio.
+- [keyword-density-report](https://github.com/LucasFerrazSEO/keyword-density-report): CLI de densidade de palavra-chave e n-gramas mais frequentes, ajustada para o português do Brasil.
+- [llm-api-python](https://github.com/LucasFerrazSEO/llm-api-python): Scripts Python prontos para enviar um prompt a 13 APIs de IA e receber a resposta.
 
 ## Como contribuir
 
