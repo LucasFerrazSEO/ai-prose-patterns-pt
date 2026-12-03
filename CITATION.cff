@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "ai-prose-patterns-pt"
+abstract: "Editorial linter for Brazilian Portuguese that flags six structural patterns common in AI-generated prose, such as rhetorical questions answered at once and false ranges. Not an AI detector. Offline CLI by Lucas Ferraz."
+version: 1.0.0
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: MIT
+repository-code: "https://github.com/LucasFerrazSEO/ai-prose-patterns-pt"
+url: "https://lucasferraz.com"
+keywords:
+  - brazilian-portuguese
+  - cli
+  - content-audit
+  - editorial-lint
+  - linter
+  - open-source
+  - portuguese
+  - portuguese-language
+  - python
+  - seo
+  - writing

@@ -6,6 +6,8 @@
 
 `ai-prose-patterns-pt` is a free, open source command-line tool that flags six structural constructions common in machine-generated Brazilian Portuguese prose: a rhetorical question answered at once, a negative list, a trailing analysis gerund, a false range, a self-certified frankness marker and dramatic fragmentation. It is an editorial lint for people who write and revise text, not an authorship detector. It runs offline on a txt, md or html file, and the report is printed in Brazilian Portuguese.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 ## Contents
 
 - [What it checks](#what-it-checks)

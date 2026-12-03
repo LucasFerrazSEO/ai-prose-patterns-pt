@@ -6,6 +6,8 @@
 
 `ai-prose-patterns-pt` es una herramienta de línea de comandos gratuita y de código abierto que señala seis construcciones estructurales comunes en la prosa en portugués de Brasil generada por máquina: una pregunta retórica respondida de inmediato, una lista negativa, un gerundio de análisis al final de la frase, un falso rango, un marcador de franqueza autocertificada y la fragmentación dramática. Es un lint editorial para quienes escriben y revisan textos, no un detector de autoría. Se ejecuta sin conexión sobre un archivo txt, md o html, y el informe se imprime en portugués de Brasil.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 ## Contenido
 
 - [Qué verifica](#qué-verifica)
