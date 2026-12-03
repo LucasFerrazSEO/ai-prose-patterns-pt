@@ -8,8 +8,28 @@
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Lint editorial em linha de comando para padrões de texto gerado por máquina em português do Brasil |
+| Para quem é | Quem escreve e revisa texto em português do Brasil |
+| Problema que resolve | Construções estruturais comuns em texto gerado por máquina que a checagem de clichês e vocabulário avulsos não pega |
+| O que verifica | Pergunta retórica respondida na hora, listagem negativa, gerúndio de análise no fim da frase, falsa amplitude, franqueza autocertificada, fragmentação dramática |
+| Entrada | Arquivo txt, md ou html, texto passado com `--texto` ou entrada padrão |
+| Saída | Avisos no terminal por arquivo, código de saída 0 quando os arquivos são lidos e 2 quando um arquivo não pode ser lido |
+| Requisitos | Python 3.9+, só biblioteca padrão |
+| Onde roda | Offline |
+| Idioma do relatório | Português do Brasil |
+| Limitações | Expressões regulares com falsos positivos, não é detector de autoria e só serve para português do Brasil |
+| Licença | MIT |
+| Versão | 1.0.0 |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Como citar | Cite this repository (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [O que a ferramenta verifica](#o-que-a-ferramenta-verifica)
 - [Requisitos](#requisitos)
 - [Instalação](#instalação)

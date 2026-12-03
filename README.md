@@ -8,8 +8,28 @@
 
 Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Command-line editorial lint for machine-generated prose patterns in Brazilian Portuguese |
+| Who it is for | People who write and revise text in Brazilian Portuguese |
+| Problem it solves | Structural constructions common in machine-generated prose that individual cliché and vocabulary checks do not catch |
+| What it checks | Rhetorical question answered at once, negative list, trailing analysis gerund, false range, self-certified frankness, dramatic fragmentation |
+| Input | txt, md or html file, text passed with `--texto`, or standard input |
+| Output | Terminal warnings per file, exit code 0 when files are read and 2 when a file cannot be read |
+| Requirements | Python 3.9+, standard library only |
+| Runs on | Offline |
+| Report language | Brazilian Portuguese |
+| Limitations | Regular expressions with false positives, not an authorship detector, and only for Brazilian Portuguese |
+| License | MIT |
+| Version | 1.0.0 |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| How to cite | Cite this repository (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [What it checks](#what-it-checks)
 - [Requirements](#requirements)
 - [Installation](#installation)

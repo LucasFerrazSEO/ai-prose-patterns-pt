@@ -8,8 +8,28 @@
 
 Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Lint editorial en línea de comandos para patrones de prosa generada por máquina en portugués de Brasil |
+| Para quién es | Quienes escriben y revisan textos en portugués de Brasil |
+| Problema que resuelve | Construcciones estructurales comunes en la prosa generada por máquina que la revisión de clichés y vocabulario sueltos no detecta |
+| Qué verifica | Pregunta retórica respondida de inmediato, lista negativa, gerundio de análisis al final de la frase, falso rango, franqueza autocertificada, fragmentación dramática |
+| Entrada | Archivo txt, md o html, texto pasado con `--texto` o entrada estándar |
+| Salida | Avisos en la terminal por archivo, código de salida 0 cuando se leen los archivos y 2 cuando un archivo no se puede leer |
+| Requisitos | Python 3.9+, solo biblioteca estándar |
+| Dónde se ejecuta | Sin conexión |
+| Idioma del informe | Portugués de Brasil |
+| Limitaciones | Expresiones regulares con falsos positivos, no es un detector de autoría y solo sirve para portugués de Brasil |
+| Licencia | MIT |
+| Versión | 1.0.0 |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Cómo citar | Cite this repository (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Qué verifica](#qué-verifica)
 - [Requisitos](#requisitos)
 - [Instalación](#instalación)
